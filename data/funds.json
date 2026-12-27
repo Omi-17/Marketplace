@@ -1,0 +1,96 @@
+{
+  "asOf": "27-12-2026",
+  "fetchedAt": "2026-12-27T09:52:30.265Z",
+  "funds": [
+    {
+      "category": "Large cap",
+      "fund": "Nippon India Large Cap Fund - Direct Plan - Growth Option",
+      "nav": 105.9344,
+      "navDate": "24-12-2026",
+      "change1d": -1,
+      "ret1y": 0.55,
+      "ret3y": 10.4,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "Flexi cap",
+      "fund": "Parag Parikh Flexi Cap Fund - Direct Plan - Growth",
+      "nav": 95.6431,
+      "navDate": "24-12-2026",
+      "change1d": -0.71,
+      "ret1y": 0.31,
+      "ret3y": 11.17,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "Mid cap",
+      "fund": "HDFC Mid Cap Fund - Direct Plan - Growth Option",
+      "nav": 230.813,
+      "navDate": "24-12-2026",
+      "change1d": -1.04,
+      "ret1y": 3.27,
+      "ret3y": 13.42,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "Small cap",
+      "fund": "Nippon India Small Cap Fund - Direct Plan - Growth Option",
+      "nav": 204.8225,
+      "navDate": "24-12-2026",
+      "change1d": -0.52,
+      "ret1y": 9.65,
+      "ret3y": 10.64,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "ELSS (tax saver)",
+      "fund": "Quant ELSS Tax Saver Fund - Direct Plan - Growth Option",
+      "nav": 465.3142,
+      "navDate": "24-12-2026",
+      "change1d": -0.33,
+      "ret1y": 9.66,
+      "ret3y": 10.42,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "Nifty 50 index",
+      "fund": "UTI Nifty 50 Index Fund - Direct Plan - Growth",
+      "nav": 178.0805,
+      "navDate": "24-12-2026",
+      "change1d": -0.96,
+      "ret1y": -2.5,
+      "ret3y": 6.78,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "Aggressive hybrid",
+      "fund": "DSP Aggressive Hybrid Fund - Direct Plan - Growth",
+      "nav": 415.872,
+      "navDate": "24-12-2026",
+      "change1d": -0.72,
+      "ret1y": 1.09,
+      "ret3y": 9.57,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "Short duration debt",
+      "fund": "HDFC Short Term Fund - Direct Plan - Growth Option",
+      "nav": 35.6368,
+      "navDate": "24-12-2026",
+      "change1d": 0.05,
+      "ret1y": 4.51,
+      "ret3y": 7.08,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    },
+    {
+      "category": "Liquid",
+      "fund": "HDFC Liquid Fund - Direct Plan - Growth Option",
+      "nav": 5679.1206,
+      "navDate": "27-12-2026",
+      "change1d": 0.02,
+      "ret1y": 6.63,
+      "ret3y": 6.87,
+      "url": "https://www.amfiindia.com/net-asset-value"
+    }
+  ]
+}

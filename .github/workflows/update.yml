@@ -1,0 +1,73 @@
+name: Update data and deploy
+
+on:
+  schedule:
+    # Every 15 min during Indian market hours (03:30-10:15 UTC, Mon-Fri)
+    - cron: "*/15 3-10 * * 1-5"
+    # Hourly otherwise (crypto, funds, metals keep moving)
+    - cron: "5 * * * *"
+  workflow_dispatch:
+    inputs:
+      force_loans:
+        description: "Refresh loan rates even if recent (uses Claude API credits)"
+        type: boolean
+        default: false
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "README.md"]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: marketplace
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Fetch data
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          FORCE_LOANS: ${{ inputs.force_loans && '1' || '0' }}
+        run: node scripts/update.mjs
+      - name: Commit data if changed
+        run: |
+          git config user.name "marketplace-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No data changes"
+          else
+            git commit -m "data: update $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase
+            git push
+          fi
+      - name: Stage site
+        run: |
+          mkdir _site
+          cp index.html _site/
+          cp -r css js _site/
+          cp -r data _site/data
+          touch _site/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
