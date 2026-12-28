@@ -1,7 +1,13 @@
 {
-  "fetchedAt": "2026-12-28T10:56:26.542Z",
+  "fetchedAt": "2026-12-28T11:12:26.787Z",
   "sections": {
     "market": [
+      {
+        "title": "Indian Stock Markets Rebound: Sensex Climbs 340 Pts, Nifty Up",
+        "source": "Rediff MoneyWiz",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUkl5Zk9VQzg2TTN3R3JCRkNjMWk0MkRHcGZGNjlfdW5LZ2dLZDV5YWswWFhEN0ptUHo2c2xPVTRqU3Uxb3ZXRUx5NVk3QmZMdFhhLUYzVmxWYlExLWJmb0RFc2hJbElYNkpnX29GTzFoSERXVC0yM3JUVmRBWVNXbWdMR05janV4ZTlVM1B4OXI3aWJxbzN2bmpNXy1aWjNBYkRKR2tqV3FYbE5mRW1QUNIBtgFBVV95cUxQTExBUXhENkktd3l1VThKWnJqNnJqNzlvbk42UXhHSUVFS0ltMUNuWHJWLXBybW0xVGYxQUEzNUMyZmcwOE9zVThmS2w3S3Z6eThQRjlxaEZ4ZDJjVHpacEJZcnVadzBHcThLZ3pQMzZFUzNuQmN1Y01hMEY3QUd4WWtENE15bHFzX3Vyb042SVRYT2ZnZ0pCa1c2VEVtcDY5UHRRQ1FrUGVQampNd3VSTGtWQXZvQQ?oc=5",
+        "published": "2026-12-28T10:54:18.000Z"
+      },
       {
         "title": "Sensex climbs 339.88 points; Nifty rises 110.25 points",
         "source": "Telegraph India",
@@ -13,12 +19,6 @@
         "source": "Kotak Neo",
         "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNZlZtbjRhYjZTSWgxM0tRQWRGdDlUQUV3Sm1OWDhNd0tVWHpZS1BDbXMyMGZ2ZkF4M2ZjU0dBVTVqSkJ0TjRvUXZDWVc1cS1SZ19QcmJiZGNKZVpZZUdmTW9GM0VNSVVTMkxCZ0Raczd0Mkk3emRJTzhjSGJXckJjNFQwS0VaX2pyb3ZvLXlycVEtRFVQYTdmQjlYeUJGNG5FaU1EdnBWM2JhaWdVbVI2a3hWZno5UzJJYkYyeWlWU3VXOFUwaUZac240LVpvMlFhYTdjOVBLMHpmQTVC?oc=5",
         "published": "2026-12-28T07:06:13.000Z"
-      },
-      {
-        "title": "Stock Market Update 28 December 2026: Sensex Fell Over 250 Pts, Nifty 50 Below 25,200 in Early Trading",
-        "source": "Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQaDFMWGFMaFlEd2ZPN2JqUmhDWTJIUTBSVlFIWHhaWVpjX2tLVUxkSmFSM01zQ3dMZm5Bc0VFWmU3dnJzSzRwRjhtTkNzb2FHWjJvaDZweWNXaUNXUTI0SlNGcUNMa3dXekgxZmFlQWFFRFhUMUdZVzlhWGRRSHVtTTNyRFhFZEM4WXVSNWt5VnBLbG45YWExMlNZSFdyMGp0UmZobHEtbkpQN3d2Vlk2V3VLMVQ0aEZUX0p1cjkzTWE3cFpOT0ptaWl6THJkc3JjSzIxQzU2VXk?oc=5",
-        "published": "2026-12-28T04:47:31.000Z"
       },
       {
         "title": "Indian stock markets open flat amid weak Asian cues, elevated crude prices and year-end volatility",
@@ -97,10 +97,10 @@
         "published": "2026-12-28T06:34:52.000Z"
       },
       {
-        "title": "Nippon India Growth Mid Cap Fund Dividend Plan- IDCW Payout Option",
+        "title": "Nippon India Banking and Financial Services Fund - Dividend Plan-IDCW Payout Option",
         "source": "Alice Blue",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOERESUlMRVQ1ZGVTQTREZ29GUGtuU3N1OWY2UDUteUhYOHRVTjNZQXNiUi00SXpzN3ZXVEYyUmlXd2ptNVNlSjA0aWg5Yk5pVFRRSExiM3VBY2N6cUo2YnVhTmJndmpHSDdFQUR6aDNGdnBJeVltVTFRbWZ1azVnenJma09zTW9qZlRieHVZRnF5NDRqSGMzcTYtb2I0azR2cTVPcFNId2d3SWtUenpsX3hjMFJyNURh?oc=5",
-        "published": "2026-12-28T05:23:31.000Z"
+        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRnB3VEFCd0tZemtLd05WUmd1aFkxalZYYnBZTC1WUURyR0Y3TGZjSmF6NDFPZ2pISXhydUlvZGcyLUY2UmtkZmR4dEtMT0N6aTdjYlVVUkJGOUF4QnprNjhRLUk2TElteEk4VFZmRUQ4Y0FuWC1iSDl0TmZSSGZkZnB3aGVSNGM3MjR2Q29EVjRhaVFpeld3TkdsVlBWNzJPTGZJSkc2SnZEV0p5M2NoUVlsdm5Kak0yQURxQXNnLVJ3UHFpS0tiZFJZNHdjQQ?oc=5",
+        "published": "2026-12-28T00:41:43.000Z"
       },
       {
         "title": "Mutual funds growth in November: SIP contributions dip, account closures exceed new registrations for 2nd",
