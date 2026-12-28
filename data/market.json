@@ -1,7 +1,7 @@
 {
   "asOf": "24 Dec 2026, 3:42 PM IST",
   "marketStatus": "Market closed (last close)",
-  "fetchedAt": "2026-12-27T10:10:22.190Z",
+  "fetchedAt": "2026-12-28T02:46:43.757Z",
   "items": [
     {
       "key": "sensex",
@@ -29,41 +29,41 @@
     },
     {
       "key": "gold24",
-      "value": 127260,
-      "change": 0,
-      "changePct": 0,
+      "value": 127250,
+      "change": -10,
+      "changePct": -0.01,
       "url": "https://www.goodreturns.in/gold-rates/",
       "note": ""
     },
     {
       "key": "gold22",
-      "value": 116650,
-      "change": 0,
-      "changePct": 0,
+      "value": 116640,
+      "change": -10,
+      "changePct": -0.01,
       "url": "https://www.goodreturns.in/gold-rates/",
       "note": ""
     },
     {
       "key": "silver",
-      "value": 165000,
-      "change": 0,
-      "changePct": 0,
+      "value": 164900,
+      "change": -100,
+      "changePct": -0.06,
       "url": "https://www.goodreturns.in/silver-rates/",
       "note": ""
     },
     {
       "key": "copper",
-      "value": 1128.86,
-      "change": 20.49,
-      "changePct": 1.88,
+      "value": 1122.72,
+      "change": 4.1,
+      "changePct": 0.44,
       "note": "",
       "url": "https://finance.yahoo.com/quote/HG%3DF"
     },
     {
       "key": "aluminium",
-      "value": 243.89,
-      "change": -12.24,
-      "changePct": -4.78,
+      "value": 245.75,
+      "change": -8.46,
+      "changePct": -3.33,
       "note": "",
       "url": "https://finance.yahoo.com/quote/ALI%3DF"
     },
@@ -77,9 +77,9 @@
     },
     {
       "key": "brent",
-      "value": 87.94,
-      "change": -2.71,
-      "changePct": -2.99,
+      "value": 88.32,
+      "change": -2.48,
+      "changePct": -2.73,
       "url": "https://finance.yahoo.com/quote/BZ%3DF",
       "note": ""
     },
