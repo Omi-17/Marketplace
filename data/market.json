@@ -1,7 +1,7 @@
 {
   "asOf": "29 Dec 2026, 3:42 PM IST",
   "marketStatus": "Market closed (last close)",
-  "fetchedAt": "2026-12-29T21:09:25.457Z",
+  "fetchedAt": "2026-12-30T02:37:55.175Z",
   "items": [
     {
       "key": "sensex",
@@ -29,57 +29,57 @@
     },
     {
       "key": "gold24",
-      "value": 127150,
-      "change": 1200,
-      "changePct": 0.95,
+      "value": 127160,
+      "change": 10,
+      "changePct": 0.01,
       "url": "https://www.goodreturns.in/gold-rates/",
       "note": ""
     },
     {
       "key": "gold22",
-      "value": 116550,
-      "change": 1100,
-      "changePct": 0.95,
+      "value": 116560,
+      "change": 10,
+      "changePct": 0.01,
       "url": "https://www.goodreturns.in/gold-rates/",
       "note": ""
     },
     {
       "key": "silver",
-      "value": 165000,
-      "change": 5000,
-      "changePct": 3.13,
+      "value": 165100,
+      "change": 100,
+      "changePct": 0.06,
       "url": "https://www.goodreturns.in/silver-rates/",
       "note": ""
     },
     {
       "key": "copper",
-      "value": 1122.2,
-      "change": 8.25,
-      "changePct": 0.78,
+      "value": 1126.32,
+      "change": 14.44,
+      "changePct": 1.27,
       "note": "",
       "url": "https://finance.yahoo.com/quote/HG%3DF"
     },
     {
       "key": "aluminium",
-      "value": 241.29,
-      "change": -7.2,
-      "changePct": -2.9,
+      "value": 240.5,
+      "change": -8,
+      "changePct": -3.22,
       "note": "",
       "url": "https://finance.yahoo.com/quote/ALI%3DF"
     },
     {
       "key": "usdinr",
       "value": 93.57,
-      "change": 0.73,
-      "changePct": 0.78,
+      "change": 0.07,
+      "changePct": 0.07,
       "url": "https://finance.yahoo.com/quote/INR%3DX",
       "note": ""
     },
     {
       "key": "brent",
-      "value": 86.91,
-      "change": -3.24,
-      "changePct": -3.59,
+      "value": 86.42,
+      "change": -3.73,
+      "changePct": -4.14,
       "url": "https://finance.yahoo.com/quote/BZ%3DF",
       "note": ""
     },
