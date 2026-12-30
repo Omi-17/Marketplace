@@ -1,69 +1,69 @@
 {
-  "asOf": "30 Dec 2026, 3:53 PM IST",
-  "fetchedAt": "2026-12-30T10:23:58.726Z",
+  "asOf": "30 Dec 2026, 4:04 PM IST",
+  "fetchedAt": "2026-12-30T10:34:15.247Z",
   "coins": [
     {
       "symbol": "BTC",
       "name": "Bitcoin",
-      "priceInr": 4554454,
-      "priceUsd": 48623,
-      "changePct24h": 0.11,
+      "priceInr": 4548129,
+      "priceUsd": 48553,
+      "changePct24h": 0.13,
       "url": "https://www.coingecko.com/en/coins/bitcoin"
     },
     {
       "symbol": "ETH",
       "name": "Ethereum",
-      "priceInr": 147447,
-      "priceUsd": 1574.14,
-      "changePct24h": 1.11,
+      "priceInr": 147207,
+      "priceUsd": 1571.5,
+      "changePct24h": 0.98,
       "url": "https://www.coingecko.com/en/coins/ethereum"
     },
     {
       "symbol": "USDT",
       "name": "Tether",
       "priceInr": 93.61,
-      "priceUsd": 0.999356,
-      "changePct24h": 0.02,
+      "priceUsd": 0.999283,
+      "changePct24h": 0.01,
       "url": "https://www.coingecko.com/en/coins/tether"
     },
     {
       "symbol": "BNB",
       "name": "BNB",
-      "priceInr": 43083,
-      "priceUsd": 459.95,
-      "changePct24h": -0.43,
+      "priceInr": 43038,
+      "priceUsd": 459.46,
+      "changePct24h": -0.47,
       "url": "https://www.coingecko.com/en/coins/binancecoin"
     },
     {
       "symbol": "XRP",
       "name": "XRP",
-      "priceInr": 70.74,
-      "priceUsd": 0.755261,
-      "changePct24h": -0.57,
+      "priceInr": 70.7,
+      "priceUsd": 0.754766,
+      "changePct24h": -0.53,
       "url": "https://www.coingecko.com/en/coins/ripple"
     },
     {
       "symbol": "SOL",
       "name": "Solana",
-      "priceInr": 5644.29,
-      "priceUsd": 60.26,
-      "changePct24h": 0.88,
+      "priceInr": 5635.26,
+      "priceUsd": 60.16,
+      "changePct24h": 0.79,
       "url": "https://www.coingecko.com/en/coins/solana"
     },
     {
       "symbol": "DOGE",
       "name": "Dogecoin",
-      "priceInr": 4.37,
-      "priceUsd": 0.04662917,
-      "changePct24h": -0.46,
+      "priceInr": 4.36,
+      "priceUsd": 0.04655462,
+      "changePct24h": -0.49,
       "url": "https://www.coingecko.com/en/coins/dogecoin"
     },
     {
       "symbol": "ADA",
       "name": "Cardano",
-      "priceInr": 11.66,
-      "priceUsd": 0.124468,
-      "changePct24h": 0.73,
+      "priceInr": 11.65,
+      "priceUsd": 0.124407,
+      "changePct24h": 0.68,
       "url": "https://www.coingecko.com/en/coins/cardano"
     }
   ]

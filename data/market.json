@@ -1,13 +1,13 @@
 {
-  "asOf": "30 Dec 2026, 3:41 PM IST",
+  "asOf": "30 Dec 2026, 3:42 PM IST",
   "marketStatus": "Market closed (last close)",
-  "fetchedAt": "2026-12-30T10:23:59.148Z",
+  "fetchedAt": "2026-12-30T10:34:18.518Z",
   "items": [
     {
       "key": "sensex",
-      "value": 81546.42,
-      "change": -635.56,
-      "changePct": -0.77,
+      "value": 81642.69,
+      "change": -539.29,
+      "changePct": -0.66,
       "url": "https://finance.yahoo.com/quote/%5EBSESN",
       "note": ""
     },
@@ -77,9 +77,9 @@
     },
     {
       "key": "brent",
-      "value": 85.35,
-      "change": -4.02,
-      "changePct": -4.5,
+      "value": 85.41,
+      "change": -3.96,
+      "changePct": -4.43,
       "url": "https://finance.yahoo.com/quote/BZ%3DF",
       "note": ""
     },
