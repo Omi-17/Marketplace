@@ -1,7 +1,7 @@
 {
   "asOf": "31 Dec 2026, 3:42 PM IST",
   "marketStatus": "Market closed (last close)",
-  "fetchedAt": "2026-12-31T16:18:24.991Z",
+  "fetchedAt": "2026-12-31T18:01:38.174Z",
   "items": [
     {
       "key": "sensex",
@@ -53,17 +53,17 @@
     },
     {
       "key": "copper",
-      "value": 1252.29,
-      "change": 138.23,
-      "changePct": 12.47,
+      "value": 1248.17,
+      "change": 134.1,
+      "changePct": 12.1,
       "note": "",
       "url": "https://finance.yahoo.com/quote/HG%3DF"
     },
     {
       "key": "aluminium",
-      "value": 240.57,
-      "change": -7.95,
-      "changePct": -3.2,
+      "value": 238.42,
+      "change": -10.11,
+      "changePct": -4.07,
       "note": "",
       "url": "https://finance.yahoo.com/quote/ALI%3DF"
     },
@@ -77,9 +77,9 @@
     },
     {
       "key": "brent",
-      "value": 89.95,
-      "change": -0.2,
-      "changePct": -0.22,
+      "value": 89.99,
+      "change": -0.16,
+      "changePct": -0.18,
       "url": "https://finance.yahoo.com/quote/BZ%3DF",
       "note": ""
     },
