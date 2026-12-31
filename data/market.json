@@ -1,7 +1,7 @@
 {
   "asOf": "31 Dec 2026, 3:42 PM IST",
   "marketStatus": "Market closed (last close)",
-  "fetchedAt": "2026-12-31T18:01:38.174Z",
+  "fetchedAt": "2026-12-31T22:37:21.645Z",
   "items": [
     {
       "key": "sensex",
@@ -53,9 +53,9 @@
     },
     {
       "key": "copper",
-      "value": 1248.17,
-      "change": 134.1,
-      "changePct": 12.1,
+      "value": 1244.04,
+      "change": 129.97,
+      "changePct": 11.7,
       "note": "",
       "url": "https://finance.yahoo.com/quote/HG%3DF"
     },
@@ -77,9 +77,9 @@
     },
     {
       "key": "brent",
-      "value": 89.99,
-      "change": -0.16,
-      "changePct": -0.18,
+      "value": 90.26,
+      "change": 0.11,
+      "changePct": 0.12,
       "url": "https://finance.yahoo.com/quote/BZ%3DF",
       "note": ""
     },
