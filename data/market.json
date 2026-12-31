@@ -1,29 +1,29 @@
 {
-  "asOf": "31 Dec 2026, 1:23 PM IST",
-  "marketStatus": "Market open",
-  "fetchedAt": "2026-12-31T07:53:38.256Z",
+  "asOf": "31 Dec 2026, 3:41 PM IST",
+  "marketStatus": "Market closed (last close)",
+  "fetchedAt": "2026-12-31T10:18:06.950Z",
   "items": [
     {
       "key": "sensex",
-      "value": 82033.02,
-      "change": 486.6,
-      "changePct": 0.6,
+      "value": 82568.89,
+      "change": 1022.47,
+      "changePct": 1.25,
       "url": "https://finance.yahoo.com/quote/%5EBSESN",
       "note": ""
     },
     {
       "key": "nifty50",
-      "value": 25232.3,
-      "change": 153.65,
-      "changePct": 0.61,
+      "value": 25309.9,
+      "change": 231.25,
+      "changePct": 0.92,
       "url": "https://finance.yahoo.com/quote/%5ENSEI",
       "note": ""
     },
     {
       "key": "banknifty",
-      "value": 62807,
-      "change": 153.55,
-      "changePct": 0.25,
+      "value": 62959.55,
+      "change": 306.1,
+      "changePct": 0.49,
       "url": "https://finance.yahoo.com/quote/%5ENSEBANK",
       "note": ""
     },
@@ -53,33 +53,33 @@
     },
     {
       "key": "copper",
-      "value": 1295.63,
-      "change": 181.84,
-      "changePct": 16.26,
+      "value": 1254.81,
+      "change": 142.17,
+      "changePct": 12.84,
       "note": "",
       "url": "https://finance.yahoo.com/quote/HG%3DF"
     },
     {
       "key": "aluminium",
-      "value": 240.98,
-      "change": -7.94,
-      "changePct": -3.19,
+      "value": 240.59,
+      "change": -7.62,
+      "changePct": -3.07,
       "note": "",
       "url": "https://finance.yahoo.com/quote/ALI%3DF"
     },
     {
       "key": "usdinr",
-      "value": 93.73,
-      "change": 0.16,
-      "changePct": 0.17,
+      "value": 93.46,
+      "change": -0.11,
+      "changePct": -0.12,
       "url": "https://finance.yahoo.com/quote/INR%3DX",
       "note": ""
     },
     {
       "key": "brent",
-      "value": 87.86,
-      "change": -2.29,
-      "changePct": -2.54,
+      "value": 88.9,
+      "change": -1.25,
+      "changePct": -1.39,
       "url": "https://finance.yahoo.com/quote/BZ%3DF",
       "note": ""
     },
