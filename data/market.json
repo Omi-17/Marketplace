@@ -1,13 +1,13 @@
 {
   "asOf": "1 Jan 2027, 3:42 PM IST",
   "marketStatus": "Market closed (last close)",
-  "fetchedAt": "2027-01-01T10:45:56.650Z",
+  "fetchedAt": "2027-01-01T12:38:52.494Z",
   "items": [
     {
       "key": "sensex",
-      "value": 82154.55,
-      "change": -94.64,
-      "changePct": -0.12,
+      "value": 82228.83,
+      "change": -20.36,
+      "changePct": -0.02,
       "url": "https://finance.yahoo.com/quote/%5EBSESN",
       "note": ""
     },
