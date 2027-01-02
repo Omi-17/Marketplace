@@ -1,7 +1,7 @@
 {
   "asOf": "1 Jan 2027, 3:42 PM IST",
   "marketStatus": "Market closed (last close)",
-  "fetchedAt": "2027-01-01T12:38:52.494Z",
+  "fetchedAt": "2027-01-02T01:56:15.957Z",
   "items": [
     {
       "key": "sensex",
@@ -29,25 +29,25 @@
     },
     {
       "key": "gold24",
-      "value": 125840,
-      "change": -160,
-      "changePct": -0.13,
+      "value": 125830,
+      "change": -10,
+      "changePct": -0.01,
       "url": "https://www.goodreturns.in/gold-rates/",
       "note": ""
     },
     {
       "key": "gold22",
-      "value": 115350,
-      "change": -150,
-      "changePct": -0.13,
+      "value": 115340,
+      "change": -10,
+      "changePct": -0.01,
       "url": "https://www.goodreturns.in/gold-rates/",
       "note": ""
     },
     {
       "key": "silver",
-      "value": 160000,
-      "change": 0,
-      "changePct": 0,
+      "value": 159900,
+      "change": -100,
+      "changePct": -0.06,
       "url": "https://www.goodreturns.in/silver-rates/",
       "note": ""
     },

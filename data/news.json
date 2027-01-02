@@ -1,18 +1,18 @@
 {
-  "fetchedAt": "2027-01-01T20:49:28.364Z",
+  "fetchedAt": "2027-01-02T01:56:15.091Z",
   "sections": {
     "market": [
+      {
+        "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+        "published": "2027-01-01T18:27:01.000Z"
+      },
       {
         "title": "Indian stocks suffer first annual loss in 11 years",
         "source": "CEO Magazyn",
         "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPd2dlY3BKYm4xNzktb1VoY21zeWxja3I3Z015dFdvVEZweFZNdTM1WkdYUFo5WWd0Zk8zUm5mbFl5OHV2QUNIMnVHNDZaOHZfWlF1Z0E3MzZ4bmVjQmZZNmJ2bF9mMTVQTWlpd19ZR3BXX3FxbEh1dmM5a19VNi13MU9kTmVTZi13Z0E?oc=5",
         "published": "2027-01-01T15:47:01.000Z"
-      },
-      {
-        "title": "No stock market high for over 2 years: Will Sensex finally break the bear grip to hit 1 lakh in 2027?",
-        "source": "The Times of India",
-        "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWkZOcFEyVkhTMUlCYmdaejBfMlZPeVVUcnNqblo1SU1NNHpJRERJZmJuX1NtZTlKLUVVd1NLTF9NWVBUS3Nlc1Q5bnVibHNsLTk3Ym05VDBNcEdDR2x2ZWoyRFpGQmNuN0NpLWpEXzBGckh0eDZzVV9kSm8wNlNuZlNwTnBzUTFmSF95NVRlYjlQU0ZqVGxrdXNfUUNaaGdOQW9uQmU0YkVXRGZHR1pxeHVoX2xMNlFOVmxlWmlnaGZ1ZWpRLWlCWjd5SjJKREdsaTQzM3duY2RuME9RT0dmaTF4c2Nkb3ZUcUFiVjBZV1BBQk1nUnkwTnFDYmFPU3JtN2thWkx2LUlGaEt1YVhCRlpMTQ?oc=5",
-        "published": "2027-01-01T14:41:00.000Z"
       },
       {
         "title": "Share Market Today: Benchmarks Finish in the Red as BSE Sensex Drops a Little Over 94 Points; Nifty 50 Sheds More Than 34 Points",
@@ -33,13 +33,19 @@
         "published": "2027-01-01T06:26:00.000Z"
       },
       {
-        "title": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues",
+        "title": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
         "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUk1iUW5XTUdXZWllTTVWRTlUdmlzOTB2QVJQa1YtTG0zU1FhMVQ3alZFRTNFQ2JvaGR3RU44cWRaa2NPRjgtZU9mNzBlR2VOSm1GVE80em9Yd3hfWmJZMlpWVk1OczZ5QjZ4SVJjRUpOS1pMMW81eFQ0M0F5QUVyOEtKR3pnWlFub1hNYXU2NzFuVURPQnM1ME0tdFhZX3dSMkl2S0tUdlpzcVZGX1pCblYxa0dyZzhsZEREc3B6VE9Jd1A2cGNfeUxGTlBISEpPRjNxQnJxVGtvQ3RxNHBuU2UxR0RzbWxOOTEwNlpIb9IB9AFBVV95cUxQWXBLRHhidnM5N3I0TXlwdDdUclViX19pVDF4VXhaR2tYNzBBZmM0WHF2d3Z2T3V6UGtIc2ozajR5SFd1R21rRmlfTkg1dDA0N3NjNDNxTHRHYVduXzdDbVg1cjNJRVV0N3d3UUVsbFdZMEp2Uy04R2RQWENvdGtfVTVjSkNvTkRNTHhIdkl2MTRjeGZNNkdGTnRpbUVqTFBzSVY4X0VQWWpuSk9fajFJS2xYN1BrTjQwd3I2QkhLRU1rUWVDWnpETG1KVG1mZE1qbm5yQnVzb3doankyd3NEMWEyc2xnRU1HOUZtaG5xZUUyR1Vp?oc=5",
-        "published": "2027-01-01T01:20:17.000Z"
+        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXfSAZMCQVVfeXFMT2NIZ3BDTTI0a0xaS2hlS05ocnNUdDlaRWZvTHNLdlhWWmVKX2tHdk5vdkd6VjQ0c0NFbXdTZEFGU0gycnNFLXp2cV9RYWNyV1lHS2pOb2VGcDloTFJ1aXdUUGhMUllQcWp2OWFoTXZ4ZlFJSl9oakNDdnNXUUpuU1doZFRZc2hmNVQwU3RLcG56Um9MOWpQa1hTbDhtcnBuVnZJdnRsSFBUeE1yNk1PaTB2X1RURE9EQmZEa2VWM1lFNHFYUHM1eFhJdlNNWXZTVG1lb1ZHSE5jOGRyVGc5RnU3eGZYdXZycWFXSW1TTFRlU2tCYjE2RHpPRVN2RUFlTnphTk1BNG43Mm5IaEt1c2FtUTA?oc=5",
+        "published": "2027-01-01T02:53:28.000Z"
       }
     ],
     "metals": [
+      {
+        "title": "Gold, silver prices today, 2 January: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT1JRWnNBdDhpNXlxQjdQdzhacUZKWjMxVDJ5alpxTWpOSzRtM2p5WUZCNzNBT01DU0tTOXhDWWVXeWJNOXk2Q2R2TVJQejkzaFR5SXdCUzhyOXh1ZkxJZEwxcFhuY3A3SFNBaW50dGpYWE96ZWFyeHhRdm5CaG8xZU1KLWt5NGNkeS1NNy01MXgxZlh5Z0NpbXRLZHpmZHpuajJkV25pSUtYeG1TdUw3cE5XcjdjWUhsWi1fMlZoZV9xaTVQQ3R3X3hWYm95ZmFHRUYwcHh5dEZJS0Jzcnl5TVl2dHJ3OWxOUmVHWWZEQzA1dzNyall2dGtOakVfaEdSSHpTb2hZQdIBjAJBVV95cUxQQmhJUFZNOUtscVpHWEg1VmpLbklWNVdWZDdwZThPcFFBMHl3REJnSklxWmdPb0NXR0lVMGxYZmpoTjR2QkcxMnl3LVlERWVKU1Uxc2ZtcFBESl9kWXVUaVo2akVmbXZWQkUxMFBYRFQxNGwtNldhQWlmZ21Hb2tzWThieFJlT2E0dWNpcE13S2FRWFFMNWFocWxiUGVGMXA3SEZiZ0o3QjB2N2NqMTZoZHlHMzd4aFZKd1BEUGJDeWpIcjJ6emU1SUFNSXJnV3o4cnhzekxZTWlKMDVJN3hlcDFnXy1RUlJ1Zk5lTnVjX01rNW5hUlMyWkl1TDF0UzhnR2RxZDlRdy1xMG5G?oc=5",
+        "published": "2027-01-02T01:34:55.000Z"
+      },
       {
         "title": "Multi Commodity Exchange Silver Ends 2026 With 41% Loss",
         "source": "Multibagg AI",
@@ -65,16 +71,10 @@
         "published": "2027-01-01T06:02:17.000Z"
       },
       {
-        "title": "Gold, silver prices on January 1, 2027: Yellow metal tops ₹1.24 lakh, silver hits ₹1.5 lakh on New Year; check latest rates here",
-        "source": "Business Today",
-        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxObUk3cVlMVHZxcXVPN3VvZ2Jza0xRMi1JRVhGLVUtcS1PZDBBUFBQb3h1TG9BWlAyVk55VER5SUMxRUY3d01vZjQ5YVQ3QXY2YmJpdlRCMkg0SmNjYXBCTm13QWpxcnByS1JIUmlWa3BmQ2hsaEJzUlFaUnQ0UXppWWZ1Rm1GYUFqdklGMEZDWTl0TkFVbEVEWG9nUkVxRWFUcmpvbVR6VnRhRmpfTC1VSk1DcGVYdUhaWUROblpwNDFGRUl3clRWWWh1d2RCZ2dLb3BkS1BrOERSUC1VdUtIeXhrZWgwaFZvdUNIWktxREQ5YVdiYzFGWmRoanpPRlA1UGt6c2tjMk4xZkRlQlpBQXQ4Z3NkN05yMmVfNUFsYVDSAaYCQVVfeXFMUENnTTFjVWdFU3QtSEdlQXNRMkJqTGtCbHpTT2RuVFcxdWhUTE4zOWM0VjRPaExiNmRtZ0V3OWctbElRamozNHMtUEUzaUpJYnowdGdmXzJWYmZvZ1RqTlU3Z1d6TDBTV1dsRS1QMGRDejlla0dlaDY4TElHSWE5UG9IZWhVeEoyR09uT29VVnZFZWI0bHhzcnAzWXViQ2RhNFZ2eXJDYjdiZDhtaDdveHlPMFVhNlp5U1kwLVNMMWN6UktTYlhfRFRNWlBHNVE4TktrbzZqWUhIYllDb0toMmg5d0pLNXRvM0NIZXVvaHpCbkdqR29kRnl0SjQ0b1htQnhYajhhOVdvZTdKTHA3XzNPY2VGVG9sS3dFOHJ0QjR0bTFWbWR3?oc=5",
-        "published": "2027-01-01T04:57:53.000Z"
-      },
-      {
-        "title": "Gold, silver prices today, 1 January: Check retail rates of 24K, 22K gold, 999 silver in Delhi, Mumbai and Kolkata",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPMnJxbW9wbEl6cExtUEt5Wmk4ZGxHYklyMFJ0YU1FRmdoQU9VSV9TUi1Dekx6XzBqWkpQTFpSbllNcnQ4QWV0TkQwU0FyeEFWNms0UHpjSG5vNkUyVXREWXQ0VXBPQzhvbXdLQzFPZzdEWng3WWkzeV9kVElkaWRGazFtd01OTGdyRUtLcHFISU02TU9jeVk2bFRVYWZGQk5DQ1lqaTg0bjZhTzFQMkV6MW1oSG55eVYwdUVZMi03S0plWGlxUTJCZklRaHQybXRnbGt3eFBBekh0a3FhUFFaMVBnX0Vld3B6WDdQdDNmTVMxSWh2aFI5RF82aE5Fck1UYXh3aWxSUdIBjAJBVV95cUxQTG1wdHFOVF9CVk9DM1dFT0hDSlBUa0Z6TUh1YjRVbjgtN1R2RXpna04wcXNQWUdpVkZTelZ6ZHNCVE1zdV9KRlk2WW1fcWs0ZVQxNjJRVzBXQ19MWmZMZEFfMzZLYW8yZjVudnRydDh6MEQwZEd3WFNIRU15dm0zWFB0SkFNMnM3OUVqaXNmbDdzNWVEWXh5bUFxV1B4OWVjRl84NXNaUlQ3aUFmdXZYY3AtVEpKTjBNUlcxWVZUX1o5OFNWeHZHZFhCdG9lRlJtSW83OEJiX2VERVVScUtCa2NXSFRsbzVNVXIxdTI0T0l5VTBwZmhRNi05cWlobU12MFl6N2FRQTJGOHd1?oc=5",
-        "published": "2027-01-01T03:52:12.000Z"
+        "title": "Gold, silver plunge up to 6 pc on global weakness",
+        "source": "DD News",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WDdGT0hBNnlMT05mWElQdVhhdVFlSzdMQnVqbWlVTFQwcHRCLU5IZUFYUzZpSFh2VHpMaFhYUGtaSUN1ZG5aVUJLZzRObmdZQkotcm41ODlYaW9zeHBfdEJJczZvVW5heHNYZUtMZXRIeENiREtjTV9FV1hkR1k?oc=5",
+        "published": "2026-12-31T17:14:20.000Z"
       }
     ],
     "funds": [
@@ -117,12 +117,6 @@
     ],
     "loans": [
       {
-        "title": "Banks raise deposit rates faster than lending rates amid funding pressure",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMTlnV3N2M3NiUzg4ak9Bb2dSZ05uY0dJclFXX3Q3cVZOMTBqYm52VmpaeHFwbGhsYUxLNzF6cE5HY09HSHJyRmdQTlBIeXlaY293QUZucnFUYUFYaGJsTzYwT3VSOUNGc3JiSXVoS0g3VktrMkt5SUplQzV6VTlzRldwbG5POFNJRmdBckdILWgzVUpNZi1xdWZDTlhCYS1WaGROa1ljamh2Ym5paEhZN0xaTHcwRmRqSmY0V0dYWHA0aVXSAcgBQVVfeXFMTUFvNFlReHJsdDE2MHBmckJmUEEwS2E5VGZVZTdPWVZFRHJ3c3dfZUlfZ1VqaldKMkNWVllVNmtNZEpKc1E4Z1AwdlFMMFdiUGtHalVkam9jMXV5VUlnUlpYWnY2aDRZMEF5dVk0MUJFSjZmeGw4TWhRYnZMcERvSmVNdkhPQkg1eEk0S3FRV0M2RlNUTS1PaTZSaTNoM2w4ZjJENHBnWmh5VjBPbXZBZjFtekdDeUxyTlZVblVqNWRTZEUtY01id00?oc=5",
-        "published": "2027-01-01T02:00:18.000Z"
-      },
-      {
         "title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
         "source": "Livemint",
         "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOdEp4aF84d2M3MkNhRktySmFvc1NrUHlROHpxVFA5Y2VZbnZQRW5rSm11QmN0S2RzVDFFejlVOF9SSzJhVDh5WDZqZVFVeDJobzhBTTZTWWROcDNUaXBHdzJfOEFrRVlKSXR0aEtLZW0zNWlYTTNSVVNQdzBMakdFdGtFYmxPUGVCeHNWNXlKU2ZEQ2VaTVJfRnFLNzJJTlVlSkhHYncwU3FCQ2N6RDhzekRhZnFvTGJrTzZYaXdxZS13b0tTNmNycGFNLWtFTmxxS2w2VUdtc1pSZEU1OG9nc1VyTHlyUkVPekJLYUN3enFxMHlnUDFybG5wSER2OEpwMG51TnEwdVpVUdIBjwJBVV95cUxPTWtZS1huLVQ0UmNJa1RsU0F1S3dvc2lGV0ZQMEw2ckhhUTZ3a2lnQnlTdS1Lck91VEdqQmtXQW9CRGN2ZFVMUEIyY2xySmJHaWdxaUROS1hrRnk0NW10dEx4R09VR2RRcXp1QldEOWx1RWJKVTNYU2VtTHVUUHoxOW5EbFFrS1NTRTBtaVVhZVd6eEJ1bHR5cnlwYWdZSHo1TjZyWnR1aXVxSzNJa3RrZHgzM210eGRhMC1IUzNid083VEdhV0gxa3dKSlVXRnpScUVmREJaRlF4RTY5NXlFNElIeVI3RlpLMHVYd09RdHJhRmhzS2ZFY2JYVHM1V1lvQjRDNWcySE90X3pyUEdR?oc=5",
@@ -155,16 +149,16 @@
     ],
     "crypto": [
       {
+        "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+        "published": "2027-01-01T18:27:01.000Z"
+      },
+      {
         "title": "India Crypto Industry Seeks Clear FEMA Rules for Cross-Border Deals",
         "source": "CoinGabbar",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjJYSmtIaGF3UDBqemQyNHU4ZVNTbGNJTEJScDJXMWswNEo3UVdhTXk2NmVtQUk3b2FQSlhwNWgxaUhJemhJd09oUEp4ZmlkQ2tKOEVxa3JUeTlrckRfR05CbFZuVngwU2d5TTdBUmY2YS1vRVRXd0NhWjQ1UTViTw?oc=5",
         "published": "2027-01-01T12:24:00.000Z"
-      },
-      {
-        "title": "India’s MeitY seeks public input on a possible dedicated AI law",
-        "source": "Crypto Briefing",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2thaElEVVRmQjNUU2Y4ZmZVZU05V0IwQzZtWnVYTFV2V1ZiRWlTM2JwQ2pGNHhXZXNaQXlKclZJbUxnU1NYQlBzSzAtZlJfdUNLWGUySkFhWE9La2dCa2pwQW9iSGh3TnhDV0dzV2JrT1Rmamd4ZWFzQ1Z5WHl4SWF3?oc=5",
-        "published": "2027-01-01T11:47:31.000Z"
       },
       {
         "title": "Zee Business. . Understand the legal relationship between Indian investors and global crypto platforms, including the applicable laws, investor rights and available legal recourse ",
@@ -179,16 +173,16 @@
         "published": "2026-12-31T07:06:14.000Z"
       },
       {
+        "title": "India investigates CoinSwitch over $5 billion crypto transactions",
+        "source": "grafa.com",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmpmMTAya3lZNEtjNU83VElYb3dPQU5BdFNuQ212NWtyZUlseTNVcGx0TDJ1Yk00bVNsZXpHTTNwVlo5Y0tXeHVPUHFvakdmcHVTSlJVdmkzRUJiNVlNTmhHcGFzUUlRZEFhWUFsNkVsWXk5OGc3MUtXQlJLWjBKWkppYml3bmh6RXRnV2VBTnNpZFc2TGlJMnhYRVJfQQ?oc=5",
+        "published": "2026-12-31T06:45:13.000Z"
+      },
+      {
         "title": "Bitcoin tops $51,000 as proposed security upgrade lifts market sentiment",
         "source": "Business Standard",
         "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY1ZiZzE3QU11M05rQXJyemt5d1A0NUNSU256RzBpVjdXRzM2bE5fbjJzNDU1TjYzamg3SXNVUFNZTmpfZVJLcXFuSDFBckdFU1BkcTVENFlIaVBwaU5UTFROcWpiNENRWHFyUzQtM3JNWHZQd2NFSnpFSDJyUWtWUzNKeG1IQk1nS1cwbV96NmJ0R2VfT0xNeWxJaGxZOEJxczJtVy1paHB1R3pBZW5leld4eU01VjhxUUxUS0Fna2ZNRFFXV1B6d3hpMWp0MzNuaW9uMThJcW1EWERvU29VVDFB0gHnAUFVX3lxTE1WdTFWUGpySkdwamJvTXZNbm4wQktRSTc4eklwZUtVVUdIOERZR2VielFhRlRtR19rUklSTTI2Yk1sYTRLb3lEMDE1bWhMRXBQXzhPQndqVEd5QTZHS2M5Y2NUSDJ4N3RRUjZrdnpKMXJBby1QbXpjdWI1WXhsQUxZOG9ia0ZyVG1oTzczTk5UQ3MySDhDWjVyQm1xckVoenc3NUZDYkUxT0JNNWs2TGZMQllzLVkwTjlEMF93ZmUyNzl3OS1za0RxT1FIUHA4c3RXNnlraGhpSlZzRlNUUGVGc0RMSENVcw?oc=5",
         "published": "2026-12-31T05:31:47.000Z"
-      },
-      {
-        "title": "India panel pushes cautious path for crypto regulation",
-        "source": "grafa.com",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2hFbXlzTTBsOEx1Mm5iWGRjMlRXcll3TENjX1FBS1VJTUVSSHEwbzQ5ZlVHQktscE1meE53di11aDR5bzlqOVVBTjlzd2lHXzFDSHFUOHZDRDhEODkyMlN5enYyS25GVW02Sk1mV0J1VjJwVUJYMFlXSUstRzg4TVc5YzdvUktubFE4cnZwSk4?oc=5",
-        "published": "2026-12-31T01:25:11.000Z"
       }
     ]
   }
