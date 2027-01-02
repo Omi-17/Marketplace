@@ -1,12 +1,30 @@
 {
-  "fetchedAt": "2027-01-02T01:56:15.091Z",
+  "fetchedAt": "2027-01-02T09:00:10.853Z",
   "sections": {
     "market": [
       {
-        "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-        "published": "2027-01-01T18:27:01.000Z"
+        "title": "Sensex Vs S&P 500, Kospi, Nikkei: How Far Could Markets Fall If The US-Iran War Escalates?",
+        "source": "NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRGdSZktmckg5UUFLRVo5R0wtaDJ4M1JaaUViNzl1RWJGenNpTGNGUHNMOVNoOHRNNnpoeU10bGRrSFVkMHF6bFo1aEdXZ0o5UGpidmlzeXpCN0ZsYkhVZU8yay1yS0lVck9IYmNGYklmSU1rNGs4dFZWODJlSjVzekJhc2ROZG44NjdNcNIBlAFBVV95cUxOaTJqQm9WQ196QzR4dUMySTRFS1loVXhxd2IzWDFyZUt5YmNCT29wZnlHVnNqTlhsZll0YXQzOTJod0pySURsaG54VmVDQUotUzVfVWs2WmxjYWpablRnN0JodWI2VVJOTDVXb051OExLTkpQWE9vSzRiR1BIclY5T1NaSFRtT2ZMQ2ZwUzlPdmJvajVo?oc=5",
+        "published": "2027-01-02T06:12:50.000Z"
+      },
+      {
+        "title": "US-Iran War: Sensex, Nifty Crashed 11% When The Conflict Began In 2026. Will History Repeat In 2027?",
+        "source": "NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNEU2LTR5QnR4ZHNIV2dvWVBEcklianp4a0N6SXlxaXhiaGJPaEpNODlNWkl5V1Q5TldtLU1BNmRrQUhIUXNvdng2c1dhQ281SnNJd2VFZ1BmWVYwZVZsWkUzdm1QN0ozYzVkd3ZoaUkySkNGRzlURjhvSmhLZ19GRmdYbE9Dc3FxQ3N1VXlreWVJeE0yR05uMkNRRWpXRjljRFNJNktGVnkzVzViNTBCU2JaZVVCRi1RNm5ZbVNzLURwS1dEZFlDNDFjX0NPQ3pvcElkemV30gHeAUFVX3lxTE83SWNvZFlRYVZXMi1jaDhTREJDOU9FNVdjbjNNZUlrOTNFTVROMU4yZ2EtbU9tTGhqUjdhVS1CM0M4RzJMNURSVEZrUG9HUko5dFNoaGZCSHRUb3FKUzVmeXZhNnRVS3dPYUc1MlBJaTN6Vzk3VjNLV0NpM29tZGlrTlJNbngyZFBheTJxcWpIbWlCYm9JWlp0Vjl6My1WbDJ2V1FjV3I4dnI2MU9vWVNWRXdrWm1IUmp4M2JCUDM0bUhOeFNxTjV6MlMxbE1KY2VVOHRWRFBIRUk0ZDN0dw?oc=5",
+        "published": "2027-01-02T05:34:51.000Z"
+      },
+      {
+        "title": "FII DII Activity Turns Negative on Day One of 2027 as Both Investor Groups Sell ₹1,899 Crore in Indian Equities",
+        "source": "Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaG1KSlowWGVsNEs3LWdzamh6aFZncHJLMWRlTDRhYVBnU3JuYWs2eklUcTdfN0tvTHJqSHNBcEg5ZkRQaHFEVlRaZVhZbFBnN2xsb0Yyd3BDUDJ6Z001MmxCT0s5UGRKSEhCR2h2SFBjRXoxU2hNZ0lyU1BJWm9yX2djRHg2WTcydktIVGZMZjlVTDU0ZlpNM3lJOVBmMUFhT0RqelN6OXEtSGdLOXI3YlgyZjR6Z2l1THRwX3dOZ3hGX3R4ZHZfcHIzOWM1dDI5STZkdE0zNk91cFNXMjJNcmVUTXBIMkk?oc=5",
+        "published": "2027-01-02T05:13:00.000Z"
+      },
+      {
+        "title": "Sensex, Nifty End Lower in Diwali Special Trading Session as Banking Stocks Drag",
+        "source": "DD News",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMFFkNjRjN3RYOUZmdHRfUUwyRkdGTW1yR1ZKMWYwRmx3Y0ZYMVV4QmRNSnFaUm9hM0stRmdQOGFfWXAzcExZYmJadHhuMHJibm92V2RiVW1kWl9tT3VuLWNFZW90bWxNVDhLcmhJSzNBbHkxUDFvS2NPUExnaFdsTFl5QTNGUjRpLTFFOTVHRUNqSzczcTVDTWszTVBQbXFwaEFudUFBM2k?oc=5",
+        "published": "2027-01-02T04:48:15.000Z"
       },
       {
         "title": "Indian stocks suffer first annual loss in 11 years",
@@ -19,24 +37,6 @@
         "source": "Kotak Neo",
         "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNR1Nva3JRNGN5RnNSeGpRN3FHWWk5c1pnR0xHMEVGUUE3LUJNNW8tS2w3UUk3NVFzMWZXWmpaVlZBX3ZNS002T0lkeGpPMVpmQVFPbE1leU1HQkk1SVFnQnlpR21TMEdZcDltMHZ0Q2QyN0t0VDdPb042YmxDWTJvc1ZzY3BCdExEVXBrM0FCbllwX1g0TDlUZERseFo3dVNCLURNVDhDcEo4YWtHTFo2ZnZlN1FwZ1lNTFRyVHNaZFl0YzlIdnd3aC1JSkNFU2pzTnN1QTRLdlVKYTAyalZzUUVhMXdHaHdfb05reUtPOUVlbXNjUTNhWlcyVE53QQ?oc=5",
         "published": "2027-01-01T11:12:29.000Z"
-      },
-      {
-        "title": "Sensex, Nifty erase opening losses, end flat on first trading of 2027 amid geopolitical concerns, elevated crude",
-        "source": "ANI News",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUFBaRm5ac2ZwQlF5dDFiNHRwOXBmekY4MmJVVFJISVJnMm9CV3M0bHQzLVFYVy1hQmx1d2dTSXJIOUVDMkZkU05DeExLeGJFZVpPajZJMUh0RUdoYlpNenlFTU9BUU15MDFVbmlWdnh0d3ZYbTZGaVVmZHBMYUppT0QwVlY3Y2MwRjAyd2RZRU1NNlc2enlsRGFUZWU5Y1RIODdTREFyUWZmdjNsNS03N2FzZ29VcGxqTjhMUmQ4TjczRmMtTG9BRlFPZnYwa2tsNXJXUkotcFdqZVFaQzRvZUNIYjRBLXVNN0szQ05va05paVU?oc=5",
-        "published": "2027-01-01T10:18:00.000Z"
-      },
-      {
-        "title": "Indian Stock Market Today: Sensex Recovers from Early Losses",
-        "source": "Equitypandit",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNekNoR084YUtheTZOejU2V0ExUldadk9McEVwUWRSbGtKZjNCSHVOTHh4cGVCQ2tud1YxcnZxcXg4amVTekdFQVZiMkg4S2NnX1A0a283dTBhdzJlVzVqZnZEdFh4Vk03ZEFXUThPSE9SRHlNTUp6X3p3cGtjZXluaDhuZ2JFYTFLbkl4Wkw0R0NpYUU?oc=5",
-        "published": "2027-01-01T06:26:00.000Z"
-      },
-      {
-        "title": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
-        "source": "Livemint",
-        "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxORnNISzl2MlpsUVRZMi1NZ1FHR1ZNNUtXUVBYQzRqRlZaWF9yWWJiQnphOF93WXh2Y0JISDRHcXhxR3l5cFpkVFprdkxmOU9jSENBUTJ4ZkFKWUtVX1hORnUyTEotVUZIRmc5US1TaThwQVFMalpnSWt2QWU5VGg1ZWZ6ZVFnZzU1SWJha2YxWW9NQnFLS0VqbHkwZTFrUllZX21sbkk3TGdNV19SOGhMOEFzYjJwUGhGc3E1Ymw2Vl90Uk1zelZpT0RvaXloanBZQURQbzlfek5wbUlrWWlVQnFiNU02ZlQ1YUt2cjBYWHhIMzFKZEVqWHdTTmU4Um1YQmdWZkROdDg5VWdQUXfSAZMCQVVfeXFMT2NIZ3BDTTI0a0xaS2hlS05ocnNUdDlaRWZvTHNLdlhWWmVKX2tHdk5vdkd6VjQ0c0NFbXdTZEFGU0gycnNFLXp2cV9RYWNyV1lHS2pOb2VGcDloTFJ1aXdUUGhMUllQcWp2OWFoTXZ4ZlFJSl9oakNDdnNXUUpuU1doZFRZc2hmNVQwU3RLcG56Um9MOWpQa1hTbDhtcnBuVnZJdnRsSFBUeE1yNk1PaTB2X1RURE9EQmZEa2VWM1lFNHFYUHM1eFhJdlNNWXZTVG1lb1ZHSE5jOGRyVGc5RnU3eGZYdXZycWFXSW1TTFRlU2tCYjE2RHpPRVN2RUFlTnphTk1BNG43Mm5IaEt1c2FtUTA?oc=5",
-        "published": "2027-01-01T02:53:28.000Z"
       }
     ],
     "metals": [
@@ -71,13 +71,31 @@
         "published": "2027-01-01T06:02:17.000Z"
       },
       {
-        "title": "Gold, silver plunge up to 6 pc on global weakness",
-        "source": "DD News",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81WDdGT0hBNnlMT05mWElQdVhhdVFlSzdMQnVqbWlVTFQwcHRCLU5IZUFYUzZpSFh2VHpMaFhYUGtaSUN1ZG5aVUJLZzRObmdZQkotcm41ODlYaW9zeHBfdEJJczZvVW5heHNYZUtMZXRIeENiREtjTV9FV1hkR1k?oc=5",
-        "published": "2026-12-31T17:14:20.000Z"
+        "title": "Gold, silver prices on January 1, 2027: Yellow metal tops ₹1.24 lakh, silver hits ₹1.5 lakh on New Year; check latest rates here",
+        "source": "Business Today",
+        "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxObUk3cVlMVHZxcXVPN3VvZ2Jza0xRMi1JRVhGLVUtcS1PZDBBUFBQb3h1TG9BWlAyVk55VER5SUMxRUY3d01vZjQ5YVQ3QXY2YmJpdlRCMkg0SmNjYXBCTm13QWpxcnByS1JIUmlWa3BmQ2hsaEJzUlFaUnQ0UXppWWZ1Rm1GYUFqdklGMEZDWTl0TkFVbEVEWG9nUkVxRWFUcmpvbVR6VnRhRmpfTC1VSk1DcGVYdUhaWUROblpwNDFGRUl3clRWWWh1d2RCZ2dLb3BkS1BrOERSUC1VdUtIeXhrZWgwaFZvdUNIWktxREQ5YVdiYzFGWmRoanpPRlA1UGt6c2tjMk4xZkRlQlpBQXQ4Z3NkN05yMmVfNUFsYVDSAaYCQVVfeXFMUENnTTFjVWdFU3QtSEdlQXNRMkJqTGtCbHpTT2RuVFcxdWhUTE4zOWM0VjRPaExiNmRtZ0V3OWctbElRamozNHMtUEUzaUpJYnowdGdmXzJWYmZvZ1RqTlU3Z1d6TDBTV1dsRS1QMGRDejlla0dlaDY4TElHSWE5UG9IZWhVeEoyR09uT29VVnZFZWI0bHhzcnAzWXViQ2RhNFZ2eXJDYjdiZDhtaDdveHlPMFVhNlp5U1kwLVNMMWN6UktTYlhfRFRNWlBHNVE4TktrbzZqWUhIYllDb0toMmg5d0pLNXRvM0NIZXVvaHpCbkdqR29kRnl0SjQ0b1htQnhYajhhOVdvZTdKTHA3XzNPY2VGVG9sS3dFOHJ0QjR0bTFWbWR3?oc=5",
+        "published": "2027-01-01T04:57:53.000Z"
       }
     ],
     "funds": [
+      {
+        "title": "8 equity mutual funds lose over 8% in December; 4 see double-digit losses. Do you own these funds?",
+        "source": "The Economic Times",
+        "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPVzF4Q2J2cDdwODNWdjJvR2hMdU9oeU9WQXhfRU83REJDNjdZeld2ejFpNmY0UWEwYzRsNmJIbDZhWjU0ZWZDdnZLaXRYeHRKbHdNOXNkRG9HcDdtUzF4ZXUyS3p1TFIyWmFsWkpTT3gyVzBwaE9fRFpEX1lLQ2gzVDJvTFRKY09JWmxRYWdwTlJiZGNxaU5PVmlSODkyUk05TEFPak5MVmk5WHJpajh3a3NRbGhOYjJFWnR1bUVlS0U5YXZmUHZPb05qdEhiUFNEUlZBMWdnOHlMRmdCODk4aDQ4eldic01sNm5kOFZkczZleVFNQWV2RzJnck1SdWItSkNNZnB1Um4zQzhDbGVxd2c2Q3Q1c3JqVVE?oc=5",
+        "published": "2027-01-02T07:25:56.000Z"
+      },
+      {
+        "title": "How US Bond Yields Affect the Indian Stock Market: A Simple Guide",
+        "source": "Upstox",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUFhMSENCNHlMWjc3SnFnRTFnM01HOXBrOFJSUGEyTGJNUll4SkNObTBuT0U0a1FxM3pUT3g4alNqdTBQeVdiY3ZST2ZrWmdpN0F1OGViX0YtYWMxX3VhMDNoNnJrbXNyaDFYN0hvajZxMG5LQ3ByZFlEbXpXbVh6WjJuSHVBc05rX0gyU09DT05relR1VmNWd3ZXRWQ0bjZzcjJ0S3pGZVRuNEZ1U0x3WFZIcUpfZnhmX0JFVktzWVM?oc=5",
+        "published": "2027-01-02T06:26:29.000Z"
+      },
+      {
+        "title": "Mutual fund industry eyes Rs 100 lakh crore milestone in 2027",
+        "source": "The Financial Express",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdzAxc09sWkVpbHF5SWthd0Q4RlAtY1kzT0RLbUFFWVhvRnZqVmxOWks0bHlZVmtaQW5nUmN5Q1dNODljZGlWVFdzcHk3WGtYRzZJVUxydjh5Ukkza3F5aEdTR3JjX1VKeHNGRHBvUkRReWFvNGlWNHFYM01fZkZFcEs1S1lGQzlHLUdnaWJnQjMtTTVvNnh3ZVBFZ0hINDZSVnN0dVZZMnlWVzRfeHhsekVldzV3X1By0gG_AUFVX3lxTFBhTEc0b1VUU2wySzFQcTR3YjJuNEVCejNjMk5iaURmTjdjUWhTbE1pTE12RmxaX1h4dy1yeXIzTkN0bUlsOWdmMkFZcXZMZzRXa1BjZ2NyQTVrMmV3Y1JpVkJIVFRQZzhTLWpzbjhub19RQUVDVk5nQmsxaDhpc2V0R2kzR1BpQ3h1M2ZJWThUQV9YcjhlSGpjODFVQUYxSlVhWWJXVWZ4T2dubmJKMF8xVEpla0t6LWdCRHByZ0N3?oc=5",
+        "published": "2027-01-01T15:46:57.000Z"
+      },
       {
         "title": "12 Mutual Funds With 1-Year Returns Above 34.9% (Jan-27 Update)",
         "source": "Myinvestmentideas",
@@ -91,31 +109,19 @@
         "published": "2027-01-01T12:57:39.000Z"
       },
       {
-        "title": "Pharma and healthcare mutual funds top December return charts. Can 2026's outperformers sustain their rall",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOeFpxY1VCeXlLNndkSzNJNVUzeG5KRG5oSzluanRDeXNjWDlNMDZfbkZEUElWMDI3SHZjYVBtaWVNcEJrdjN0ajk0TEtHSG9hbWJNMFppalBMS1h0czFlSU0yUFV1T2VoN19XUnM2bmI3WHdiQzMtZGlzaU11b2ZsNU93dE5kSmdpQkZmdzNIZEQ4LTY4dTNyeGE4X1E3dTgxeEhrdWxIb0lCREFNQkpnWUFpSEJEWTNCblBLNXNfdW9vc2MwY0ZWeTIxZUZOaVY0WWhfQXBabkY3R2VxUHM2RjVSVC1qSWZSS1ZLdnBDR0RkMEtPSVN2UTFYMUFJU2FvMWxXUDNmei01Y2vSAZACQVVfeXFMTWcwaGNTV2lOZmdBNGFKVVh2N0toWmtjdi1TX0ZDOUdUa3Z3T0JYajd6d1g4RF9hNzgxN2VGSHVpa0RpeGplRFotclpPaWxMX1piZ2NQMlpPaVdFZ2pLUThWRlVKXzZya1NBb0tNbjV4VEFhQzl4TTMwM2liVEZmYzI3WlRKeW9hMWVEVDZ1eU52NlhtSnM3YzFoc1JybTdNUGNhMk8tcS12RkhTTmtxQVlhRkxWN1o4TE1VdzczU0wzY0JPLTVaTzVRdGhkcXNuZy1xVXEzdDR3REVzN2IxcC1wV2dfSXJZdGhxRml4NGxWNWVmSVdXVUI4alNjY1RLaWNfM3RsUzdqd0RzSEF5TXI?oc=5",
-        "published": "2027-01-01T09:05:50.000Z"
-      },
-      {
-        "title": "12 Best Mutual Fund SIPs to Invest in 2027 (As per Claude AI)",
-        "source": "Myinvestmentideas",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOGpfblhSQjdVSHFIbnRmTUdIRWoxcFpSYkROWGdpZVFuQ0t1U1MxbXlJbEJGNWFGX1AtU0Q2NXlxOTJDVXFub1ZwbDhQU3VtdjZfVVREcEFNVmpDZE9FNFRyTlpDVWVDSi1uSFlvdEpSTk9HYjJWQVdWclVKQ1h3ZDA0RXUxLUx6ZHRodTZhdEc?oc=5",
-        "published": "2027-01-01T07:50:51.000Z"
-      },
-      {
-        "title": "Best mutual fund SIP portfolios to invest in January 2027",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQVF6dk1mbEQtbko2Mjg5UTBPMWE1eXcwaHpYdndPdHJCaHNwclNOVWxTUEx5VGh2dnRLWDVZQ09zek01dXJ3TmQycHJWTlItRTJJMWxETDFlV09mak5aYWctSXFzRUJOSWUyMkFvSXJZeXU1bEhydWhYQ2NZN1JoMG93RFV3RHNNSzZYd2E3WHZqTnFXTk9PRHZnNDQ3MVNQOUZGanFEd2pqYjVPVXg2OHhodWJUTWVkOXlGbGM3ZU7SAcYBQVVfeXFMT0VNaHJIelN0cWduX3Y1M2ZwbTY0LW5uZ0ZwZ3oxeE8zVWRkc2dyM0gzSTRPNDNhdmNjd3BfSDVlZXFwMDlMVndNS0RzYWlkWUdGSlBGeVpEMzE3c3V6SnA5TlFObHZQQ1ctTlRzSEF4Skx3SmJDdkQzZFdYSmFCSEZlRzZoc0FodGVpZkd3RG00Wk5tR3VtTEhTdzNRbk1Wc2FBZHlhM2JjUGF3Sy1kWFZKSC02NnpLeFFwZmRhYjkzZkMzeGVn?oc=5",
-        "published": "2027-01-01T04:20:25.000Z"
-      },
-      {
-        "title": "International mutual funds in 2026: From AI-led rallies to investment restrictions, what lies ahead in...",
-        "source": "Moneycontrol.com",
-        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSFdXRU5sZy1TMkFqUGF0Y1E2U1VmeU1fM2VQNHIxQUo3V0VxNW4zM1ZLM25kWW9QNTBaYlBHenJLUEZCeDcwTjZERi1Odk40Snd6YlVwYXFvU18wSGFrQ1lOZTI1TEdFa2pCaG8zTHB3UFZWV1QtN2lhTXR4T0JfZjVxU1ZXbl9PUnNmUEh1NGZvVnZ1ekhkOXJrMS00bmVKS2hyN0RwRGN6eXZSc2d1OUk3S1RhRDliWno1ZDBrNWpRZE91dWV1aVN1cklHc2ljUC1rTjZiVFFEM1dwVk1NMnF5RUNSQWtJLVNYMjl0V2JXMmdCMkhLQy1wX0NVTk13NFo0ZmpoUWRrNzTSAZACQVVfeXFMTkdJYWpoOXprR1luX1ZmRVRLa2pkWjlqUHRuQ2IwSzRLUVJpSVFGU2d6X2NSYUV2YkVUSGxJenpXeDQxT0xRdWFDX3BkRm4xOERGMXFvc25sVGllOEV4RnJDSy10ako1c1h2N3RJVUZBVmxZV0J1aFljWnhDSzRtbl9GcHcwTkJkN0swMzRCN09nWDBsX0M2b19FZkpMS2oyUmN1d0FLNHJSdWRGd0RfMlN2LUJKcGdLM1VxM0lGaW8wR3ljRzRWNW1yWHRRXzBzN2VVZmNIZVlnWE1WMHBlV0ljd0l0Nm1memlDNUpPcHE3VHFfZFp6QXp6V0ZmRDJ2R2NxVG9YNkVzemlIUXVCcVo?oc=5",
-        "published": "2026-12-31T02:30:05.000Z"
+        "title": "Chasing returns, ignoring risk: What mutual fund investors got wrong in 2026 and how to fix it in 2027 — Experts suggest",
+        "source": "Livemint",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWDBIRU1Jc3N4c0xwLVZPY19NTVFEaWgzWFlwLVBlYVM0RXU2NnNGNEhfdHZNUjFEeFRzc2tlV3hsc3Y0a0xicU5JakNoUU5HSG93SUpwU0dmdm5KbzFEckJzVEkzT0FFcm5vYUdTUXJfMy1FWFlpWWFGX3Zja0R6UFYxaXYwaW8xQlJzZUZvSFI3NUpPbGF0NDVJNTlwV3I0VVdlQmlodTRuZGZyTGZMVmFvNmtyek5sYlJfUVR3MnNuSkRsVkV0UXlsbHJnSTNJNEtOd1BOdWd6Z096LTl3cS1TdTV1VEVRWUlrVUNGM3FuMGtoa01MbXdLM3QzWlZrckNHMkFEMEJ3RzNqQTdndDFB0gGXAkFVX3lxTFBRZ3NtMFB0TzEzU3dQNUZDeE1BR0MxTG5VTTI0dDNHVW53bVZRNHp2M2lsZHFNU2lveFpmbzBUam9SUUtwTjBuc1N2d3V2S005Xzl4NnM3eGlMTlUwUnJNbVl3c0pYQzAtRVZoM01fMm4tRFBqS0VCb0JmajBMM0I4ekt3VUV6Mk9CSkFGMV92aWtnT0hOdTJNQi1TejJ1MUxNa2V3TjhBMzM1S1NNMzB4REZlLVU0ZmJueTFrUnlXWUNvQjNacWJMVWhWMFdhWWdERnE5b1BISzFjb1Z5ZlZYVmVpSEhFQTZ6eUZ6UjMxRENEY2JKaTZNYnE4bncxRi0yNE1MeENmTXhtY3NjbzlZVERwNUdOUQ?oc=5",
+        "published": "2026-12-31T10:25:27.000Z"
       }
     ],
     "loans": [
+      {
+        "title": "Bank Loan Rates 2027: PNB, Bank of India, Indian Bank Raise MCLR; Check Latest Rates of 7 PSU Banks",
+        "source": "NiftyTrader",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSlR6eFJheF9hRW1TTzg1ZTF3WndVVl9DUjFGem5kUHc5aE53eVpaQUpxUVowdTlqWmlackdJQVlrSENXTmljeExDYWU3cURqTGNxOEJOU1NoOGZKd2gxcUZJQ3JaRFlDeDhyMlZBMzBmMUVLbVg2cXVvaHJKcVVVZzd3?oc=5",
+        "published": "2027-01-02T04:55:26.000Z"
+      },
       {
         "title": "RBI Financial Stability Report flags inflation risks: Will interest rates rise further in 2027? Expert weighs in",
         "source": "Livemint",
@@ -139,26 +145,26 @@
         "source": "cfo.economictimes.indiatimes.com",
         "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNS08taGdMcHNxR3hyOU1TSmY3RERCbWhFUmhfeHpiNk1RajBwQ2syQWVPS3NNTVV3Q05uM2JoRzZWbTU1T0Nnem95WW1oZmViRENqQWtoelFQa1dTVGtRODF0bnUtTWNBUWFvQ1JwamlyVi10QXFEMGZrMVpZR1lVX2ZYY1p2dmJsY043TThUUXBKVlJBS1h5VUxqc2pIUy1QN1JIZ2RYdTM3anh1U2hhbkRvY2xuTjZxazAtOEQ5MlBsb3ZPUldMOGk4cm5sdnp4REMtXzZDNzJtTTlsMmR0NExjTdIB6AFBVV95cUxPMHlqNTdMQUU3WW5GSGFpbUdHX3lTMlpld1FxT1RzbU1EOVQ1bnZoaHNIQ25CQzdGNlJfb3M0TU91cUYxMWN1VU9xNVpCNWhYTHdXYUt2VUp4MTRwWDQ3cTlOcXlRbVNQb19CYVAyVV91WC1ZdjRxLUVRN3hVb0IwRzZYai1ybUNZXzVRaHpjc1ltYWIyUDdJYTQ0Qzlhc3BQdlZUOUVhR05hdGpZQWJFRlliSVpyRXZ3WXpSQzZkUXc0R2lWemZsSDdoYmE3TTdQUTZ1NDhvNmdRZVBETVFUWV9RR2xkNC1O?oc=5",
         "published": "2026-12-31T09:58:40.000Z"
-      },
-      {
-        "title": "India’s financial sector in 2026: Record IPOs, RBI rate hikes and rise of AI-driven finance",
-        "source": "SME Futures",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR0xKOXFtaXM1Q0pCNC1BcDh1dno0N0FNbFJuQmhoMUl6SDNVeFJxT252YVJtbTg5aTRhTktUSlh0SHMzcTZicGdxeHBockhpamFkalpxTzB0VDdUQVVUZzNSQ3JCMkdTalF2WXhsaVJDMW9XQURReGVrSUswRUlVd1FIU0dNWGlqbG9yZFhNSGVxMzJkcXhrTFVjN0hPOHV3Y21fTndtOWhnQkRfSURSRi13?oc=5",
-        "published": "2026-12-31T07:13:37.000Z"
       }
     ],
     "crypto": [
-      {
-        "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times",
-        "source": "The Economic Times",
-        "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
-        "published": "2027-01-01T18:27:01.000Z"
-      },
       {
         "title": "India Crypto Industry Seeks Clear FEMA Rules for Cross-Border Deals",
         "source": "CoinGabbar",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQjJYSmtIaGF3UDBqemQyNHU4ZVNTbGNJTEJScDJXMWswNEo3UVdhTXk2NmVtQUk3b2FQSlhwNWgxaUhJemhJd09oUEp4ZmlkQ2tKOEVxa3JUeTlrckRfR05CbFZuVngwU2d5TTdBUmY2YS1vRVRXd0NhWjQ1UTViTw?oc=5",
         "published": "2027-01-01T12:24:00.000Z"
+      },
+      {
+        "title": "India’s MeitY seeks public input on a possible dedicated AI law",
+        "source": "Crypto Briefing",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV2thaElEVVRmQjNUU2Y4ZmZVZU05V0IwQzZtWnVYTFV2V1ZiRWlTM2JwQ2pGNHhXZXNaQXlKclZJbUxnU1NYQlBzSzAtZlJfdUNLWGUySkFhWE9La2dCa2pwQW9iSGh3TnhDV0dzV2JrT1Rmamd4ZWFzQ1Z5WHl4SWF3?oc=5",
+        "published": "2027-01-01T11:47:31.000Z"
+      },
+      {
+        "title": "British Police Seize Record $408 Million Haul Of Cryptocurrency",
+        "source": "NDTV Profit",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWjEtRjZKY20tWHVxRDNMdkxPZzRnRHlNckk4RlNrNTlQT3FlSVA4TzZJaVBBNjBoZmxlVC1sUTgyUlpfaEVtc3NNU25HMDUxUFFKZmlQTHZvT25Wei0yUzQ2LWl6Znc4WE9vM1pCRzRYZ1ZwSFJrdklRUzh2YzJwd1pNY2tMNjNMS210YWcwYU5UNGZYSXkxTEpWM3VZQnlPeGpRaURsYlltb3ZSX0RRSUNQQnREdmxqV1BzemFxalQxbkk2SzlIczZiZDhBNnFH?oc=5",
+        "published": "2027-01-01T09:45:17.000Z"
       },
       {
         "title": "Zee Business. . Understand the legal relationship between Indian investors and global crypto platforms, including the applicable laws, investor rights and available legal recourse ",
@@ -167,22 +173,16 @@
         "published": "2026-12-31T10:43:54.000Z"
       },
       {
-        "title": "Yearender 2026: Crypto market cap falls 38% to $1.83 trillion; Bitcoin, Ethereum lose over 40%",
-        "source": "Fortune India",
-        "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMDlvOHZaQ3BMV2xpbFkzdWpBMDZlVkQwLUN5aXc5aGVQSmY4b3MtS1JWdVBQTG05R1pGUUpia3JvaWcwSVdwWTlKWVJzQkpWcDF2R09yYUliUkFLUUtuNTZmT3JjSmJIU1FwUFhzclNhcWVKNW9qVHBndXdxaHM2ODZtLWxkejk0cmRYUlZDRExQLVY1UzNSN0dlVzB0U01hWHZhaExMRFR4TmFsb3RIb2hGeHFxTzVkbFFNN3g0NHVNSldYODdNdjFfRnBRZW1vX2dfU2lLS3BtdTk4M0s00gHsAUFVX3lxTE5MVzdpMlMyc29hQVJkVDluT2tFZzRCQ2RkV1Iwd21RNk5uaGFtVXVnR0FPNmcwV0FnNG15bmV5TjZYQ29Xd015QWNsQ2ZFMUJ2M09qS0U3eHktNW81bkh0eU9OTEh1ZTZBX2sxVkJTWnlSbEtOeFNHSVVWOVVjN002U1RjNjh6TU5IOVJjVi1Kajh1ZnplWGRabHhMUm9EanhzU2lzMDc1a01jejJIX2lPWS13TE03aEVhMGFQWWlqWmJud3BYeE81cm1LYTllTmJiU1c1V0JHZ1E0ZzVOWGw2dEtxdnpOWkV6SkZS?oc=5",
-        "published": "2026-12-31T07:06:14.000Z"
+        "title": "Delhi: Cyber-fraud network busted, 23 arrested; Rs 8,000-Cr cryptocurrency trail exposed",
+        "source": "cfo.economictimes.indiatimes.com",
+        "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMGFoemZwSk9ZTU5lSUpsdUdWdzFmcXl1U0tPUjdiQi1SczQtTm94Q09kNDRKQ0dnWFpXYlpXQ01fc2huV0xTOHpHY2lTc3YxYTB6OTgzbWsta0stcTd2cllqaW5HbjJCMlRwU3pkX2dnb05neE93T3lXSjNTallXWmx1MGRKc0ZlbkRKd1BwWnFELWE1b1lqUVhtTlMzTlJEdG5sWnJQbjVPZE9vSXd1dFl5UWlvYjFKRnRQb18tNEpRcWFXSTkxYVhpQ3lhUGtnb3ZlUWFTekZOVmM5ZTFaM2tHbjdGN2czTUVXSlJMOWxNV192cGJxMC1pd9IBgAJBVV95cUxPakpQLUJadkxTQWtTSlFkNk1VZFRSRUtsTzdtbVhYOTV0RUJGUjcyaHNka2xXc181eTlxeHJBcmJZWHFTdjdYYVBtaHBHN0c4QzNDcGJFdHJfRkFNU29vYU1tTmJMQ0FZeUZBWGwtemc1VWI2TW91a2lQSWVreTh5eVFPNzVVVUQtRWFuNngwTlFTN1pCMlFiODVPLW5tQVpUNDlyUlVuREFwSEF5dzRWODFIR3lpeHppRlppM1pKNURlY2NrdGdYNFAydWJsbm54Snk4ZExLYWVwa0VmLW5ISmprSVFQQkxQbTdsOUpkb2Zsal9OdGRCUm9DZWdEZGJl?oc=5",
+        "published": "2026-12-31T09:24:14.000Z"
       },
       {
-        "title": "India investigates CoinSwitch over $5 billion crypto transactions",
-        "source": "grafa.com",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmpmMTAya3lZNEtjNU83VElYb3dPQU5BdFNuQ212NWtyZUlseTNVcGx0TDJ1Yk00bVNsZXpHTTNwVlo5Y0tXeHVPUHFvakdmcHVTSlJVdmkzRUJiNVlNTmhHcGFzUUlRZEFhWUFsNkVsWXk5OGc3MUtXQlJLWjBKWkppYml3bmh6RXRnV2VBTnNpZFc2TGlJMnhYRVJfQQ?oc=5",
-        "published": "2026-12-31T06:45:13.000Z"
-      },
-      {
-        "title": "Bitcoin tops $51,000 as proposed security upgrade lifts market sentiment",
-        "source": "Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY1ZiZzE3QU11M05rQXJyemt5d1A0NUNSU256RzBpVjdXRzM2bE5fbjJzNDU1TjYzamg3SXNVUFNZTmpfZVJLcXFuSDFBckdFU1BkcTVENFlIaVBwaU5UTFROcWpiNENRWHFyUzQtM3JNWHZQd2NFSnpFSDJyUWtWUzNKeG1IQk1nS1cwbV96NmJ0R2VfT0xNeWxJaGxZOEJxczJtVy1paHB1R3pBZW5leld4eU01VjhxUUxUS0Fna2ZNRFFXV1B6d3hpMWp0MzNuaW9uMThJcW1EWERvU29VVDFB0gHnAUFVX3lxTE1WdTFWUGpySkdwamJvTXZNbm4wQktRSTc4eklwZUtVVUdIOERZR2VielFhRlRtR19rUklSTTI2Yk1sYTRLb3lEMDE1bWhMRXBQXzhPQndqVEd5QTZHS2M5Y2NUSDJ4N3RRUjZrdnpKMXJBby1QbXpjdWI1WXhsQUxZOG9ia0ZyVG1oTzczTk5UQ3MySDhDWjVyQm1xckVoenc3NUZDYkUxT0JNNWs2TGZMQllzLVkwTjlEMF93ZmUyNzl3OS1za0RxT1FIUHA4c3RXNnlraGhpSlZzRlNUUGVGc0RMSENVcw?oc=5",
-        "published": "2026-12-31T05:31:47.000Z"
+        "title": "Indian shares head for first annual loss in 11 years as foreign investors sell",
+        "source": "PrimeXBT",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQY1hoQzNHYUhZRjBXcHUxWnRfc3NBUVVNanlmWE92emQ3UlpCcmxjZnBxLW9LQTJsSl9HQTU1VG1OaVNGZEtBQldzY1ZzMURSR3F2eHEyRE1BdEpXbEpBMTBrbHM2cGtXUkxoLVpiUTRGRXE5WXVxRmh2em9hZ3ZWcGxCQkxzTnZNckxheExlVzJwRGhMWWNrRW5JcVJyUElrVENFdWc3QQ?oc=5",
+        "published": "2026-12-31T09:02:01.000Z"
       }
     ]
   }
